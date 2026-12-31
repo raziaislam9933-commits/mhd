@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T10:21:50.750Z",
+  "generated": "2026-12-31T18:30:04.331Z",
   "total": 52,
   "successful": 13,
   "failed": 39,
@@ -234,7 +234,7 @@
     {
       "name": "Serie A",
       "site": "mhdtvp",
-      "status": "decrypt_failed",
+      "status": "no_player",
       "url": "https://mhdtvp.com/livetv/watch/serie-a/53"
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "TNT Sports 3",
       "site": "mhdtvp",
-      "status": "decrypt_failed",
+      "status": "no_player",
       "url": "https://mhdtvp.com/livetv/watch/tnt-sports-3-live-free/29"
     },
     {
@@ -324,7 +324,7 @@
     {
       "name": "T Sports (52)",
       "site": "mhdtvp",
-      "status": "decrypt_failed",
+      "status": "no_player",
       "url": "https://mhdtvp.com/livetv/watch/t-sports/52"
     },
     {
